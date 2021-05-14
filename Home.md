@@ -15,7 +15,7 @@ KeyMoji 關鍵情緒偵測 (**SENSE2、SENSE8、Tension**) 採用不同於其它
 ### `Emotions in Formula`
 <p>情緒的組成是由：詞彙 + 句型 + 語境 + 個人習慣 構成。</p>
 
-![關鍵情緒偵測](/images/KeyMoji_img01.png)</br>
+![關鍵情緒偵測](https://droidtown.co/static/public_img/KeyMojiDoc_img01.png)</br>
 
 KeyMoji 透過「句型」+「詞彙模型」的混合式演算法，將每一句的情緒偵測結果投射到二維 (SENSE2) 及八維 (SENSE8) 的情緒空間裡。另將「句型」本身的權重效果獨立成「情緒張力」(Tension) 的結果。
 
@@ -30,7 +30,7 @@ KeyMoji 有 Context_Sensitivity (語境敏感開關) 的設計。
 「黑色行動」(中性描述，被前文帶出正向)</br>
 「也一起入手了」(中性描述，被前文帶趨近正向)</br>
 
-![語境敏感開關](/images/KeyMoji_img02.png)
+![語境敏感開關](https://droidtown.co/static/public_img/KeyMojiDoc_img02.png)
 
 <aside class="warning">
 <b>由於不同的文化族群會有不一樣的價值觀</b></br>
@@ -49,8 +49,8 @@ KeyMoji 有 Context_Sensitivity (語境敏感開關) 的設計。
     * 當「**某個**」的 scope 大於「**每個**」的時候，每個玩家扮演的是 **`同一`** 個角色
 
 簡單地說，這些含有 "socping" 語意功能的詞彙，會影響句子語意的計算結果。而我們已經知道像是「**每個**」、「**都**」、「**不**」、「**沒有**」…這些詞彙都是帶有 "scoping" 語意功能的詞彙。因此在 KeyMoji 裡，我們也加入了計算 Operator 的 "Scope" 的處理。如下圖：</br>
-![Socping_1](/images/KeyMoji_img03.png)</br>
-![Socping_2](/images/KeyMoji_img04.png)</br>
+![Socping_1](https://droidtown.co/static/public_img/KeyMojiDoc_img03.png)</br>
+![Socping_2](https://droidtown.co/static/public_img/KeyMojiDoc_img04.png)</br>
 
 KeyMoji 在設計時，涉及了許多語言學典範轉移以後，對人類認知系統的許多理解的計算公式，然後利用形式語意學裡計算 Scope 的方法，最後再加上詞彙自帶的正負面表示，綜合起來得到的情緒正負面計算結果。
 
