@@ -4,7 +4,7 @@
 from KeyMojiAPI import KeyMoji
 from pprint import pprint
 
-keymoji = KeyMoji(url="http://127.0.0.1:8965/KeyMoji")
+keymoji = KeyMoji()
 
 # The bewildering sentence is generated with GPT-2 (CKIP).
 inputSTR = "人跟人的連結，就是這麼神奇，他可能會被一些人或幾個國家所欺騙下去。"
