@@ -1,6 +1,6 @@
 KeyMojiAPI 可透過 Python 的套件系統進行安裝並操作 KeyMoji 的 API 介面。
 
-確認您的電腦環境已經有 Python3.6+ 以上的版本，打開終端機 (Mac/Linux) 或命令提示字元 (Windows) 後，在只要在命令列中輸入以下指令：
+確認您的電腦環境已經有 Python3.6+ 以上的版本，打開終端機 (Mac/Linux) 或命令提示字元 (Windows) 後，在命令列中輸入以下指令：
 
 ```bash
 pip3 install KeyMojiAPI
