@@ -1,5 +1,10 @@
 # 透過 KeyMojiAPI 計算 Tension
 
+在文章中修飾用詞「形容詞、副詞 MODIFIER」、「成語、諺語 IDIOM」 與「程度中心語 DegreeHead (e.g., 很、非常)」能提高整個句子的情緒張力 Tension。  
+KeyMoji 利用 Articut 斷詞後的 POS，取出每 180 個字符裡修飾用詞數除以句子的詞彙數 WordCount。試圖呈現文章中「平滑化後，每 180 個字符所呈現的情緒張力」係數。
+
+### 範例程式 ###
+
 ```python
 from KeyMojiAPI import KeyMoji
 from pprint import pprint
@@ -49,3 +54,29 @@ pprint(tensionResult)
 status = keymoji.keymoji2visual(tensionResult, filename="tension.png")
 print(status)
 ```
+
+### 回傳結果 ###
+
+```json
+{
+ "msg": "Success!",
+ "results": [0.1791,
+             0.1667,
+             0.0986,
+             0.16,
+             0.1558,
+             0.1528,
+             0.1061,
+             0.2083,
+             0.1026,
+             0.1951,
+             0.24],
+ "sense": "tension",
+ "status": true,
+ "version": "v101"
+}
+```
+
+### 視覺化圖像 ###
+
+![](https://droidtown.co/static/public_img/tension.png)
