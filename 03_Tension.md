@@ -3,6 +3,9 @@
 在文章中修飾用詞「形容詞、副詞 MODIFIER」、「成語、諺語 IDIOM」 與「程度中心語 DegreeHead (e.g., 很、非常)」能提高整個句子的情緒張力 Tension。  
 KeyMoji 利用 Articut 斷詞後的 POS，取出每 180 個字符裡修飾用詞數除以句子的詞彙數 WordCount。試圖呈現文章中「平滑化後，每 180 個字符所呈現的情緒張力」係數。
 
+### 計算公式 ###
+![](https://droidtown.co/static/public_img/KeyMojiDoc_tension_formula.png)
+
 ### 範例程式 ###
 
 ```python
