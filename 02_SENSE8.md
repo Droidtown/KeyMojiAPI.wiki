@@ -61,5 +61,8 @@ print(status)
 }
 ```
 
+### 視覺化圖像 ###
 
-
+![](https://droidtown.co/static/public_img/KeyMojiDoc_sense8_1.png)
+![](https://droidtown.co/static/public_img/KeyMojiDoc_sense8_2.png)
+![](https://droidtown.co/static/public_img/KeyMojiDoc_sense8_3.png)
