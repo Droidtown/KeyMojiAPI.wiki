@@ -1,5 +1,7 @@
 # 透過 KeyMojiAPI 計算 SENSE2
 
+### 範例程式 ###
+
 ```python
 from KeyMojiAPI import KeyMoji
 from pprint import pprint
@@ -16,3 +18,7 @@ pprint(sense2Result)
 status = keymoji.keymoji2visual(sense2Result, filename="kimetsu.png")
 print(status)
 ```
+
+### 視覺化圖像 ###
+
+![](https://droidtown.co/static/public_img/sense2.png)
