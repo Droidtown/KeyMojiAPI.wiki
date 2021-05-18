@@ -15,7 +15,7 @@ KeyMoji 關鍵情緒偵測 (**SENSE2、SENSE8、Tension**) 採用不同於其它
 ### `Emotions in Formula`
 <p>情緒的組成是由：詞彙 + 句型 + 語境 + 個人習慣 構成。</p>
 
-![關鍵情緒偵測](https://droidtown.co/static/public_img/KeyMojiDoc_img01.png)</br>
+
 
 KeyMoji 透過「句型」+「詞彙模型」的混合式演算法，將每一句的情緒偵測結果投射到二維 (SENSE2) 及八維 (SENSE8) 的情緒空間裡。另將「句型」本身的權重效果獨立成「情緒張力」(Tension) 的結果。
 
